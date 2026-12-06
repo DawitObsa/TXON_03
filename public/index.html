@@ -3,23 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TXON Bookmark Manager</title>
+  <meta name="description" content="TXON bookmark manager">
+  <title>Linkroom — TXON 03</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="top"><div class="top-inner"><a class="brand" href="#"><span>↗</span> LINKROOM</a><div class="top-right"><span class="live"><i></i> LOCAL VAULT</span><span class="task">TXON / 03</span></div></div></header>
   <main class="container">
-    <p class="eyebrow">TXON · WEEK 03</p>
-    <h1>Bookmark <span>Manager</span></h1>
-    <p class="intro">Save useful links, mark favorites, and remove bookmarks through a simple Express CRUD API.</p>
-    <form id="bookmark-form">
-      <input name="title" required placeholder="Link title">
-      <input name="url" required type="url" placeholder="https://example.com">
-      <label class="check"><input name="favorite" type="checkbox"> Favorite</label>
-      <button>Save link</button>
-    </form>
-    <p id="status" role="status"></p>
-    <section id="bookmarks" class="grid" aria-live="polite"></section>
+    <section class="hero"><div><p class="eyebrow">BOOKMARK COMMAND CENTER</p><h1>Keep the good<br><em>stuff close.</em></h1><p class="sub">A calm, fast little vault for the links you want to come back to. No tabs lost in the noise.</p></div><div class="hero-number">03<small>CRUD / FETCH</small></div></section>
+    <section class="composer" id="add"><div class="compose-label">DROP A NEW LINK</div><form id="bookmark-form"><input name="title" required placeholder="What are we saving?"><input name="url" required type="url" placeholder="https://example.com"><label class="favorite-check"><input name="favorite" type="checkbox"> <span>Mark favorite</span></label><button type="submit">Save to vault <b>↗</b></button></form><p id="status" role="status"></p></section>
+    <section class="library"><div class="library-head"><div><p class="eyebrow">YOUR COLLECTION</p><h2><span id="total">0</span> links, sorted.</h2></div><div class="controls"><div class="search"><span>⌕</span><input id="search" placeholder="Search links..." aria-label="Search bookmarks"></div><div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="favorite">★ Favorites</button></div></div></div><div id="bookmarks" class="grid" aria-live="polite"></div></section>
   </main>
+  <footer class="footer"><div class="container"><span>LINKROOM / A SMALL INTERNET LIBRARY</span><a href="#add">Add another ↗</a></div></footer>
   <script src="app.js"></script>
 </body>
 </html>
