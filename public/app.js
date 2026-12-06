@@ -63,3 +63,10 @@ list.addEventListener("click", async (event) => {
 });
 
 load();
+
+
+const bookmarkStream = new EventSource("/api/bookmarks/stream");
+bookmarkStream.onmessage = (event) => {
+  bookmarks = JSON.parse(event.data);
+  render();
+};
