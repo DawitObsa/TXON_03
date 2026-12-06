@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TXON Bookmark Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">TXON · WEEK 03</p>
+    <h1>Bookmark <span>Manager</span></h1>
+    <p class="intro">Save useful links, mark favorites, and remove bookmarks through a simple Express CRUD API.</p>
+    <form id="bookmark-form">
+      <input name="title" required placeholder="Link title">
+      <input name="url" required type="url" placeholder="https://example.com">
+      <label class="check"><input name="favorite" type="checkbox"> Favorite</label>
+      <button>Save link</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="bookmarks" class="grid" aria-live="polite"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
